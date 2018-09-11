@@ -1,0 +1,3 @@
+# If time permitted
+I would expand all of the documentation, to make it more understandable. I would put some test to the frontend application, at least e2e test with protactor or maybe nightwatch.
+We have a lack of monitoring so i would deploy a prometheus instance scrap telemetry data, and know if its something wrong with our deployments. Also to fill the monitoring gap, i would either instrument the code with opentracing or put a service mesh like Istio to get observability of our workloads.  
